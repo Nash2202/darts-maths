@@ -1,0 +1,9 @@
+{
+  "name": "darts-maths",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practise the adding and subtracting darts needs: what the beds are worth, three darts into one score, and what's left.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
